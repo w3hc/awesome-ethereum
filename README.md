@@ -66,6 +66,7 @@
 - [Ethereum Digital Oil](https://ethdigitaloil.com/) - ETH as digital commodity resource.
 - [WalletBeat](https://beta.walletbeat.eth.limo/test/) - Wallet evaluation and comparison tool.
 - [7702Beat](https://7702beat.swiss-knife.xyz/#tools) - Tools for EIP-7702 account abstraction.
+- [oksolc](https://github.com/okcontract/oksolc) - Faster Solidity compiler written in Zig that reduces compilation time 10 to 50x and targets byte-for-byte compatibility with solc.
 
 ## Infrastructure
 
