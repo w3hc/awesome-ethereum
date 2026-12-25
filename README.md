@@ -86,6 +86,7 @@
 - [issuance.wtf](https://issuance.wtf/) - Resources on Ethereum's current issuance debate.
 - [clientdiversity.org](https://clientdiversity.org/) - Monitor and improve Ethereum client diversity.
 - [Stable Yields](https://www.stableyields.info/) - APY comparison between stablecoins.
+- [Bitpont Earn](https://www.bitpont.com/earn/ethereum/) - Compare lending markets and withdrawal liquidity on Ethereum.
 - [ETH Val](https://ethval.com/) - Ethereum validation and staking information.
 - [Forkcast](https://forkcast.org/) - Ethereum network fork monitoring and predictions.
 - [Strawmap](https://strawmap.org/) - Draft Ethereum L1 protocol roadmap maintained by EF Architecture.
