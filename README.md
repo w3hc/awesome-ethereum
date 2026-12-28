@@ -49,6 +49,7 @@
 - [Superchain Audit Service Providers](https://hackmd.io/@wbnns/superchain-audit-service-providers) - Directory of audit service providers for the Superchain ecosystem.
 - [Rekt](https://rekt.news/) - DeFi security and incident reporting.
 - [SEAL 911](https://github.com/security-alliance/seal-911) - Emergency hotline to trusted security professionals, reachable via a Telegram bot.
+- [Chainwall](https://github.com/okcontract/chainwall) - Integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults.
 
 ## Privacy
 
