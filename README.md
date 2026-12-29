@@ -70,6 +70,7 @@
 ## Infrastructure
 
 - [ENS](https://ens.domains/) - Ethereum Name Service for human-readable addresses.
+- [Ink Name Service](https://inknameservice.xyz/docs/developers) - Resolve .ink names to wallet addresses on Ink using an SDK or API.
 - [IPFS](https://ipfs.tech/) - InterPlanetary File System for decentralized storage.
 - [EAS](https://attest.sh/) - Ethereum Attestation Service for on-chain attestations.
 - [DappNode](https://dappnode.io/) - Decentralized infrastructure platform for running nodes.
